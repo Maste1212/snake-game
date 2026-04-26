@@ -1,0 +1,10 @@
+body {
+  text-align: center;
+  background-color: rgb(242, 26, 145);
+  color: white;
+}
+
+canvas {
+  background-color: #0a8fee;
+  border: 3px solid white;
+}
